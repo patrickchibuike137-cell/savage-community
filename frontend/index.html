@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10172a">
+  <meta name="description" content="Savage Community connects people with nearby professionals, products, and local sellers.">
+  <title>Savage Community — Local people. Real business.</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="ambient ambient-one" aria-hidden="true"></div>
+  <div class="ambient ambient-two" aria-hidden="true"></div>
+
+  <section id="authScreen" class="auth-screen">
+    <header class="public-header">
+      <a class="brand" href="#" aria-label="Savage Community home">
+        <span class="brand-mark">S</span>
+        <span class="brand-words">SAVAGE<span>COMMUNITY</span></span>
+      </a>
+      <div class="header-note"><span class="status-dot"></span> Built for local connections</div>
+    </header>
+
+    <section class="public-intro">
+      <div class="intro-copy">
+        <span class="intro-kicker">THE LOCAL BUSINESS COMMUNITY</span>
+        <h1>Discover local talent.<br><span>Grow local business.</span></h1>
+        <p>Savage brings buyers, sellers and skilled professionals together. Find useful products, connect with people who can help, or put your own business in front of nearby customers.</p>
+        <div class="intro-actions"><button class="button button-orange" type="button" data-auth-mode="register">Join Savage <span>→</span></button><a class="intro-text-link" href="#account-access">Already a member? Log in</a></div>
+        <div class="intro-points"><div><b>01</b><span>Shop goods from local sellers</span></div><div><b>02</b><span>Find professionals around you</span></div><div><b>03</b><span>Promote your own work</span></div></div>
+      </div>
+      <div class="intro-art" aria-label="Savage connects local shoppers, sellers and professionals">
+        <div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div>
+        <div class="art-center"><span class="brand-mark">S</span><strong>SAVAGE</strong><small>COMMUNITY</small></div>
+        <div class="art-chip chip-top"><span>✦</span><div><b>Local discovery</b><small>Find what you need</small></div></div>
+        <div class="art-chip chip-bottom"><span>↗</span><div><b>Business growth</b><small>Showcase your skills</small></div></div>
+      </div>
+    </section>
+    <section class="public-value-grid">
+      <article><span>⌕</span><h3>Find nearby</h3><p>Search products and professionals by city and neighbourhood.</p></article>
+      <article><span>▧</span><h3>Sell with clarity</h3><p>Publish goods with real photos, prices and useful details.</p></article>
+      <article><span>✳</span><h3>Show your skills</h3><p>Create a professional profile so people can discover your services.</p></article>
+      <article><span>★</span><h3>Start with a free month</h3><p>The first month of professional membership is free. Optional paid membership details will be shown clearly before payment is enabled.</p></article>
+    </section>
+    <main class="auth-layout" id="account-access">
+      <section class="hero-copy">
+        <div class="eyebrow"><span class="eyebrow-line"></span> YOUR COMMUNITY. YOUR NEXT MOVE.</div>
+        <h1>Good people.<br><span>Great business.</span><br>Closer to home.</h1>
+        <p class="hero-description">Find trusted professionals near you, discover products, and showcase what you sell or the services you offer — all in one community.</p>
+
+        <div class="hero-benefits">
+          <div class="benefit-row">
+            <span class="benefit-icon">⌖</span>
+            <div><strong>Location comes first</strong><small>Search by region, city, and neighbourhood.</small></div>
+          </div>
+          <div class="benefit-row">
+            <span class="benefit-icon">↗</span>
+            <div><strong>One account, more possibilities</strong><small>Be a customer, professional, seller — or all three.</small></div>
+          </div>
+          <div class="benefit-row">
+            <span class="benefit-icon">✳</span>
+            <div><strong>Your work deserves to be seen</strong><small>Show your services and products.</small></div>
+          </div>
+        </div>
+
+        <div class="hero-bottom-note"><span class="mini-stars">✦ ✦ ✦</span> Start local. Grow together.</div>
+      </section>
+
+      <section class="auth-card" aria-labelledby="authTitle">
+        <div class="auth-card-top">
+          <div class="auth-mini-icon">SC</div>
+          <div><p class="small-overline">WELCOME TO SAVAGE</p><h2 id="authTitle">Your next connection starts here.</h2></div>
+        </div>
+        <div class="auth-switch" role="tablist" aria-label="Account access">
+          <button class="auth-switch-button active" id="loginTab" data-auth-mode="login" type="button" role="tab" aria-selected="true">Log in</button>
+          <button class="auth-switch-button" id="registerTab" data-auth-mode="register" type="button" role="tab" aria-selected="false">Create account</button>
+        </div>
+
+        <form id="authForm" novalidate>
+          <div id="registerFields" hidden>
+            <div class="field-grid two-columns">
+              <label class="field"><span>Full name</span><input id="fullName" name="fullName" autocomplete="name" placeholder="e.g. Alex Muna"></label>
+              <label class="field"><span>Phone number</span><input id="phone" name="phone" autocomplete="tel" placeholder="+237 ..." inputmode="tel"></label>
+            </div>
+
+            <fieldset class="roles-fieldset">
+              <legend>How will you use Savage?</legend>
+              <p class="field-hint">Choose every role that applies. You can select more than one.</p>
+              <div class="role-options">
+                <label class="role-option"><input type="checkbox" name="roles" value="consumer" checked><span class="role-option-icon">◉</span><span><strong>Consumer</strong><small>Discover and contact</small></span></label>
+                <label class="role-option"><input type="checkbox" name="roles" value="professional"><span class="role-option-icon">✳</span><span><strong>Professional</strong><small>Show your services</small></span></label>
+                <label class="role-option"><input type="checkbox" name="roles" value="seller"><span class="role-option-icon">▧</span><span><strong>Seller</strong><small>Post your products</small></span></label>
+              </div>
+            </fieldset>
+
+            <div class="role-extra" id="professionalFields" hidden>
+              <label class="field"><span>Your profession</span><input id="profession" name="profession" placeholder="e.g. Electrician, mechanic, tutor"></label>
+              <label class="field"><span>About your service <em>Optional</em></span><textarea id="professionalBio" name="professionalBio" rows="2" placeholder="Describe your experience and what you do."></textarea></label>
+            </div>
+            <div class="role-extra" id="sellerFields" hidden>
+              <label class="field"><span>Business or shop name <em>Optional</em></span><input id="storeName" name="storeName" placeholder="Your shop or business name"></label>
+            </div>
+
+            <div class="field-grid two-columns location-fields">
+              <label class="field"><span>Region</span>
+                <select id="region" name="region">
+                  <option value="">Choose a region</option>
+                  <option>Adamawa</option><option>Centre</option><option>East</option><option>Far North</option>
+                  <option>Littoral</option><option>North</option><option>Northwest</option><option>South</option>
+                  <option>Southwest</option><option>West</option><option>Other</option>
+                </select>
+              </label>
+              <label class="field"><span>City / town</span><input id="city" name="city" placeholder="e.g. Douala" autocomplete="address-level2"></label>
+            </div>
+            <label class="field"><span>Neighbourhood <em>Optional</em></span><input id="neighborhood" name="neighborhood" placeholder="e.g. Bonamoussadi"></label>
+          </div>
+
+          <label class="field"><span>Email address</span><input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required></label>
+          <label class="field"><span>Password</span><input id="password" name="password" type="password" autocomplete="current-password" minlength="8" placeholder="At least 8 characters" required></label>
+          <div class="auth-inline-note" id="passwordHint">Use your registered email and password to continue.</div>
+          <button class="button button-primary button-full" id="authSubmit" type="submit">Log in to Savage <span>→</span></button>
+          <p class="auth-message" id="authMessage" role="status" aria-live="polite"></p>
+        </form>
+        <p class="privacy-note">By continuing, you agree to use the community respectfully and share accurate information.</p>
+      </section>
+    </main>
+
+    <footer class="public-footer"><span>© <span id="currentYear"></span> Savage Community</span><span>Connect locally. Move forward together.</span></footer>
+  </section>
+
+  <section id="appScreen" class="app-screen" hidden>
+    <header class="app-header">
+      <a class="brand app-brand" href="#home" data-page="home" aria-label="Savage Community home">
+        <span class="brand-mark">S</span><span class="brand-words">SAVAGE<span>COMMUNITY</span></span>
+      </a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <button class="nav-link active" data-page="home" type="button">Home</button>
+        <button class="nav-link" data-page="goods" type="button">Goods</button>
+        <button class="nav-link" data-page="services" type="button">Services</button>
+        <button class="nav-link" data-page="profile" type="button">Profile</button>
+        <button class="nav-link" data-page="membership" type="button">Membership</button>
+        <button class="nav-link" data-page="help" type="button">Help</button>
+      </nav>
+      <div class="header-account"><span class="avatar" id="headerAvatar">S</span><span class="header-user-name" id="headerUserName">Member</span><button class="logout-button" id="logoutButton" type="button" title="Log out">↗ <span>Log out</span></button></div>
+    </header>
+    <main id="appMain" class="app-main" tabindex="-1"></main>
+    <footer class="app-footer"><span> <strong>SAVAGE COMMUNITY</strong> · Your local connection hub</span><span>Respect people. Build trust. Grow together.</span></footer>
+  </section>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
